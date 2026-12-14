@@ -1,6 +1,6 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("BPR215 Ödev 1 | Ad Soyad | Öğrenci No.");
+        System.out.println("BPR215 Ödev 1 | mehmetcan sütsatan| 250053429.");
 
         BrowserHistory history =
                 new BrowserHistory("https://home.example.com");
